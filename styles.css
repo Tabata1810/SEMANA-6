@@ -1,0 +1,108 @@
+/* Fondo general */
+body {
+    background: linear-gradient(135deg, #fcefee, #e8f6f3);
+    font-family: 'Helvetica', Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding-top: 50px;
+}
+
+/* Tarjeta principal */
+.card {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 22px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    width: 380px;
+}
+
+/* Título */
+h1 {
+    color: #6c5ce7;
+    font-size: 24px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+/* Etiquetas */
+label {
+    display: block;
+    margin-top: 15px;
+    font-size: 14px;
+    color: #636e72;
+}
+
+/* Inputs */
+input {
+    width: 100%;
+    padding: 11px;
+    margin-top: 5px;
+    border: 1px solid #dfe6e9;
+    border-radius: 10px;
+    box-sizing: border-box;
+    transition: 0.3s;
+    background-color: #fafafa;
+}
+
+/* Validación visual */
+input.error-border {
+    border: 2px solid #fab1a0;
+    background-color: #fff5f3;
+}
+
+input.success-border {
+    border: 2px solid #55efc4;
+    background-color: #f2fff9;
+}
+
+/* Mensajes de error */
+.msg-error {
+    color: #e17055;
+    font-size: 11px;
+    display: none;
+}
+
+/* Grupo de botones */
+.group-btns {
+    margin-top: 30px;
+    display: flex;
+    gap: 12px;
+}
+
+/* Botones generales */
+button {
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+/* Botón enviar */
+#submitBtn {
+    background-color: #a29bfe;
+    color: white;
+    flex: 2;
+    font-weight: bold;
+}
+
+#submitBtn:hover:enabled {
+    background-color: #6c5ce7;
+}
+
+#submitBtn:disabled {
+    background-color: #dfe6e9;
+    cursor: not-allowed;
+}
+
+/* Botón borrar */
+.btn-clear {
+    background-color: #ffeaa7;
+    color: #6c5ce7;
+    flex: 1;
+}
+
+.btn-clear:hover {
+    background-color: #fdcb6e;
+}

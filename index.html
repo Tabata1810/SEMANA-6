@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro Minimalista</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="card">
+        <form id="mainForm">
+            <h1>Crear Perfil</h1>
+            
+            <label for="userName">Nombre Completo</label>
+            <input type="text" id="userName" placeholder="Ej. Juan Pérez">
+            <span class="msg-error" id="m-name">Debe tener al menos 3 caracteres</span>
+
+            <label for="userEmail">Correo Electrónico</label>
+            <input type="email" id="userEmail" placeholder="correo@ejemplo.com">
+            <span class="msg-error" id="m-email">Correo no válido</span>
+
+            <label for="userPass">Contraseña</label>
+            <input type="password" id="userPass" placeholder="Mínimo 8 caracteres">
+            <span class="msg-error" id="m-pass">Usa un número y un símbolo (!@#)</span>
+
+            <label for="userCheck">Repetir Contraseña</label>
+            <input type="password" id="userCheck">
+            <span class="msg-error" id="m-check">Las contraseñas no coinciden</span>
+
+            <label for="userAge">Edad</label>
+            <input type="number" id="userAge">
+            <span class="msg-error" id="m-age">Debes ser mayor de 18</span>
+
+            <div class="group-btns">
+                <button type="submit" id="submitBtn" disabled>Enviar Registro</button>
+                <button type="reset" class="btn-clear">Borrar</button>
+            </div>
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
